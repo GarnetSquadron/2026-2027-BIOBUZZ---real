@@ -27,7 +27,9 @@ public class OutTake {
 
         velPID = new FlywheelPID(kp, ki, kd);
     }
+    public void shoot() {
 
+    }
     public void SetHoodAngle(double angle){
         this.hoodAngle = angle;
         hoodServo.SetPosition(angle);
